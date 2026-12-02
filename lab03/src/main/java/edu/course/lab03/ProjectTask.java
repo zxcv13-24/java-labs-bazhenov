@@ -2,10 +2,12 @@ package edu.course.lab03;
 
 import java.util.Objects;
 
-public final class ProjectTask {
+// Убрали 'final' у класса, теперь от него можно наследоваться
+public class ProjectTask {
+    // Поля оставляем 'private final', чтобы сохранить неизменяемость после создания
     private final String title;
-    private final int effort;   // трудоёмкость, > 0
-    private final int status;   // 1 = низкий, 2 = средний, 3 = высокий
+    private final int effort;
+    private final int status;
 
     public ProjectTask(String title, int effort, int status) {
         if (effort <= 0) {
@@ -19,6 +21,7 @@ public final class ProjectTask {
         this.status = status;
     }
 
+    // Геттеры
     public String getTitle() { return title; }
     public int getEffort()   { return effort; }
     public int getStatus()   { return status; }
