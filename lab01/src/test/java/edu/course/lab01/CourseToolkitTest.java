@@ -80,4 +80,16 @@ class CourseToolkitTest {
             average(null);
         });
     }
+/*/ тесты для доп задания */
+    @Test
+    void testMaximum(){
+        int[] number = {1,5,3,9,2};
+        assertEquals(9, CourseToolkit.maxvalue(number));
+    }
+
+    @Test
+    void testMinimum(){
+        int[] number = {1,5,3,9,2};
+        assertEquals(1, CourseToolkit.minvalue(number));
+    }
 }

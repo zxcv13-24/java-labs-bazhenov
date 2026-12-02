@@ -59,4 +59,27 @@ public final class CourseToolkit {
 
         return (double) sum / values.length;
     }
+
+    /*/доп задание min/max */
+    public static int maxvalue(int[] number) {
+        int max = number[0];
+
+        for (int num : number){
+            if (num > max){
+                max = num;
+            }
+        }
+        return max;
+    }
+
+    public static int minvalue(int[] number) {
+        int min = number[0];
+
+        for (int num : number){
+            if (num < min){
+                min = num;
+            }
+        }
+        return min;
+    }
 }
